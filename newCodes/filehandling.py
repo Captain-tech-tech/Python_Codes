@@ -166,3 +166,41 @@ print("Valid marks : ",correct)
 #     file.write("پاکستان ❤️ ")       # this is an important use of utf-8 encoding
 # with open("data.txt", "r", encoding="utf-8") as f:
 #     print(f.read())
+
+
+
+
+# json rules :
+# keys must be string 
+# use double quotes 
+# it can't contain comments 
+
+# JSON object is converted into dictionary in python and array is converted into list in python 
+
+# Function	    Input	            Output
+# load()	    File	            Python object (dictionary,list)
+# Use when: Reading configuration files, Reading API response data saved to disk, Loading datasets
+## if a file is present in the current directory and you wanna print, then use load 
+
+# loads()	    String	            Python object (dic,list)
+## if your code contain a string and you wanna convert it into python object use loads 
+
+# dump()	    Python object	    File
+# Use for Saving API responses, Writing configuration files, Exporting data
+
+# dumps()	    Python object	    JSON string
+
+# filename = os.path.join("res","course.json")
+
+# with open(filename, "r") as f:
+#     data_py_obj = json.load(f)
+
+# json_string = json.dumps(data_py_obj, indent=4)
+
+# again_py_obj = json.loads(json_string)
+
+# with open("jsondata.json", "w") as f:
+#     json.dump(again_py_obj, f)
+
+# with open("jsondata.json", "r") as f:
+#     data = json.load(f)
