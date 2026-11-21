@@ -204,3 +204,67 @@ print("Valid marks : ",correct)
 
 # with open("jsondata.json", "r") as f:
 #     data = json.load(f)
+
+
+
+
+
+# def check_marks(marks):
+#     if type(marks) != int and type(marks) != float :
+#         raise TypeError("Marks must be an integer or float value")
+    
+#     if marks < 0 or marks > 100:
+#         raise ValueError("Marks can't greater than 100, or less than 0")
+
+
+# marks = ["Ninty",34,120,45,98,"twenty five",132,45]
+
+# for m in marks:
+#     try:
+#         check_marks(m)
+#         print("Saved : ",m)
+#     except (ValueError, TypeError) as e:
+#         print("Number : ",m,"is discorted b/c of --->",type(e).__name__, e)
+
+
+
+# import os
+# numbers_file = os.path.join("res", "numbers.txt")
+
+# with open(numbers_file, "w") as f:
+#     f.write("10\n20\nabc\n30.2\nNA\n")
+
+# def total_of_file(filename):
+#     total = 0
+#     badnumbers = 0
+#     with open(filename, "r") as f:
+#         for line in f:
+#             try:
+#                 total = total + float(line)
+#             except:
+#                 badnumbers += 1
+
+#     return total, badnumbers
+
+# sum, wrong = total_of_file(numbers_file)
+# print("Sum : ",sum,"\nWrong numbers : ",wrong)
+
+
+
+
+
+
+# filename = os.path.join("res","students.csv")
+# with open(filename,"r", newline="") as f:
+#     reader = csv.reader(f)
+
+#     header = next(reader)
+#     rows = list(reader)
+
+# for i in range(len(header)):
+#     for k in rows:
+#         print(header[i]," : ",k[i])
+
+
+
+
