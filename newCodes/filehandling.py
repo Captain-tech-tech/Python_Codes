@@ -293,3 +293,15 @@ print("Valid marks : ",correct)
 
 
 
+
+# filename = os.path.join("res","students.csv")
+# with open(filename,"r", newline="") as f:
+#     reader = csv.reader(f)
+
+#     header = next(reader)
+#     rows = list(reader)
+
+# for i in range(len(header)):
+#     for k in rows:
+#         print(header[i]," : ",k[i])
+
