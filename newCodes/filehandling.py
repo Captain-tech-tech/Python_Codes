@@ -268,3 +268,28 @@ print("Valid marks : ",correct)
 
 
 
+# import os
+# numbers_file = os.path.join("res", "numbers.txt")
+
+# with open(numbers_file, "w") as f:
+#     f.write("10\n20\nabc\n30.2\nNA\n")
+
+# def total_of_file(filename):
+#     total = 0
+#     badnumbers = 0
+#     with open(filename, "r") as f:
+#         for line in f:
+#             try:
+#                 total = total + float(line)
+#             except:
+#                 badnumbers += 1
+
+#     return total, badnumbers
+
+# sum, wrong = total_of_file(numbers_file)
+# print("Sum : ",sum,"\nWrong numbers : ",wrong)
+
+
+
+
+
