@@ -210,8 +210,51 @@
 
 
 
-square = lambda x,y,z: x+y*z
-print(square(2,3,4))
+# square = lambda x,y,z: x+y*z
+# print(square(2,3,4))
 
-add = lambda x,y,z=67: x+y+z
-print(add(45,23))
+# add = lambda x,y,z=67: x+y+z
+# print(add(45,23))
+
+
+# def sq(n):
+#     return n*n
+# nums = [45,76,34,45,67,34]
+
+# squares = list(map(lambda x:x*x,nums))
+# square = list(map(sq,nums))
+# print(squares)
+# print(square)
+
+# def is_even(n):
+#     return n%2 == 0
+
+# nums = [x for x in range(20)]
+
+# even = list(filter(is_even, nums))
+# evens = list(filter(lambda x:x%2==0,nums))
+# print(even)
+# print(evens)
+
+# def details():
+#     """
+#     This is a practice docstring and this function do nothing
+#     """
+# print(details.__doc__)
+
+
+# import math # importing complete module (.py file)
+# from math import sqrt # importing a function from a module
+# import math as m  # aliasing ofa module
+# Package Structure
+# myproject/
+# │
+# ├── main.py
+# │
+# └── mypackage/
+#     ├── __init__.py
+#     ├── math_utils.py
+#     └── string_utils.py
+
+
+
