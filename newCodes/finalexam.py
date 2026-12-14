@@ -257,4 +257,82 @@
 #     └── string_utils.py
 
 
+# l = 'a,b,c,d,e,f'.split(',')
+# print(type(l))
+# print(type(l[0]))
+
+
+
+
+while True:
+    try:
+        age = int(input("Enter your age: "))
+        break
+    except ValueError:
+        print("Please enter digits only. Try again.")
+
+print("Your age is", age)
+
+
+
+
+
+fruits = ["apple", "banana", "mango"]
+
+try:
+    index = int(input("Enter index (0-2): "))
+    print("Fruit:", fruits[index])
+except IndexError:
+    print("Index out of range.")
+
+
+
+
+prices = {"pen": 50, "notebook": 120, "bag": 1500}
+
+item = input("Enter item name: ")
+
+try:
+    print("Price of", item, "is Rs.", prices[item])
+except KeyError:
+    print(item, "is not available.")
+
+
+
+
+data = ["10", "25", "abc", "40", "4.5", "7"]
+numbers = []
+
+for item in data:
+    try:
+        numbers.append(int(item))
+    except ValueError:
+        print("Skipping invalid value:", item)
+
+print("Valid numbers:", numbers)
+print("Sum:", sum(numbers))
+
+
+
+
+try:
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+    op = input("Enter operator (+, -, *, /): ")
+
+    if op == "+":
+        print("Result =", a + b)
+    elif op == "-":
+        print("Result =", a - b)
+    elif op == "*":
+        print("Result =", a * b)
+    elif op == "/":
+        print("Result =", a / b)
+    else:
+        print("Unknown operator")
+
+except ValueError:
+    print("Please enter numeric values only.")
+except ZeroDivisionError:
+    print("Cannot divide by zero.")
 
