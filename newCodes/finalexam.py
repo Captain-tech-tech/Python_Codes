@@ -122,3 +122,96 @@
 
 
 
+# def data(name='atif',age=56):
+#     print("Your name is ", name)
+#     print("Your age is ", age)
+
+# data()
+
+# def square(n,m):
+#     return n*m
+# def add(n,m):
+#     return n+m
+
+# # print(square('a','b')) # it will give us error
+# print(add('a','b'))
+# print(square(4,5))
+
+# def pow(x,n):
+#     ans = 1
+#     for i in range(n):
+#         ans = ans*x
+
+#     return ans
+
+# print(pow(6,3))
+
+# def evenchecker(num):
+#     return num%2 == 0
+
+# print(evenchecker(3))
+
+# def findfactorial(num):
+#     f = 1
+#     while num != 0:
+#         f *= num
+#         num -= 1
+#     return f
+
+# print(findfactorial(6))
+
+
+
+
+# num = 45
+# def greet():
+#     message = "Hello beautiful people"
+#     print(message)
+
+# message = "How are you brothers and sisters"
+# print(message)
+# # print(message) # function local variables can't be accessed here
+
+# count = 0
+
+# def modify():
+#     global count
+#     count += 1
+
+# print(count)
+# modify()
+# modify()
+# print(count)
+
+
+# num = 34
+
+# def show():
+#     num = 45
+#     print(num)
+#     # global num
+#     print(num)
+# show()
+
+# x = 'global'
+
+# def fun():
+#     x = 'enclosing'
+
+#     def f():
+#         x = 'local'
+#         print(x)
+#     f()
+#     print(x)
+# print(x)
+# print(True) # True, False, None etc are built-in varibales
+# fun()
+# # LEGB Rule : If Python can't find the name in any of these four scopes, you get a NameError.
+
+
+
+square = lambda x,y,z: x+y*z
+print(square(2,3,4))
+
+add = lambda x,y,z=67: x+y+z
+print(add(45,23))
