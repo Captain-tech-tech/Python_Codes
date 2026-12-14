@@ -79,3 +79,46 @@
 #     grade = "F"
 
 # print("Grade:", grade)
+
+
+
+# colors = ["red",'blue','white','yellow','pink','green','black']
+
+# for j in enumerate(colors):
+#     print(type(j))  # it returns tuple of index and value
+#     print(j)
+
+# for i, j in enumerate(colors):
+#     print(type(i),type(j)) # the index is int and value is string here
+#     print(i, j)
+
+
+
+# names = ['Ali','Ahmad','Afzaal','Irshad','Bilawal','Nawaz']
+# marks = [78,89,67,89,65,98]
+
+# for n,m in zip(names, marks):
+#     print(f"{n:<12} : {m}")
+
+# dic = {
+#     "name":"Muhammad Atif",
+#     "cgpa":3.57,
+#     "marks":1068
+# }
+
+# for i,j in dic.items(): # dictionary iterations
+#     print(i,j)
+
+
+# data = ""
+# while data != "exit":
+#     data = input("Enter something : ")
+
+# while True:
+#     choice = input("Enter q to quit : ")
+
+#     if choice == "q":
+#             break
+
+
+
