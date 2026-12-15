@@ -264,75 +264,204 @@
 
 
 
-while True:
-    try:
-        age = int(input("Enter your age: "))
-        break
-    except ValueError:
-        print("Please enter digits only. Try again.")
+# while True:
+#     try:
+#         age = int(input("Enter your age: "))
+#         break
+#     except ValueError:
+#         print("Please enter digits only. Try again.")
 
-print("Your age is", age)
-
-
-
-
-
-fruits = ["apple", "banana", "mango"]
-
-try:
-    index = int(input("Enter index (0-2): "))
-    print("Fruit:", fruits[index])
-except IndexError:
-    print("Index out of range.")
+# print("Your age is", age)
 
 
 
 
-prices = {"pen": 50, "notebook": 120, "bag": 1500}
 
-item = input("Enter item name: ")
+# fruits = ["apple", "banana", "mango"]
 
-try:
-    print("Price of", item, "is Rs.", prices[item])
-except KeyError:
-    print(item, "is not available.")
-
-
-
-
-data = ["10", "25", "abc", "40", "4.5", "7"]
-numbers = []
-
-for item in data:
-    try:
-        numbers.append(int(item))
-    except ValueError:
-        print("Skipping invalid value:", item)
-
-print("Valid numbers:", numbers)
-print("Sum:", sum(numbers))
+# try:
+#     index = int(input("Enter index (0-2): "))
+#     print("Fruit:", fruits[index])
+# except IndexError:
+#     print("Index out of range.")
 
 
 
 
-try:
-    a = float(input("Enter first number: "))
-    b = float(input("Enter second number: "))
-    op = input("Enter operator (+, -, *, /): ")
+# prices = {"pen": 50, "notebook": 120, "bag": 1500}
 
-    if op == "+":
-        print("Result =", a + b)
-    elif op == "-":
-        print("Result =", a - b)
-    elif op == "*":
-        print("Result =", a * b)
-    elif op == "/":
-        print("Result =", a / b)
-    else:
-        print("Unknown operator")
+# item = input("Enter item name: ")
 
-except ValueError:
-    print("Please enter numeric values only.")
-except ZeroDivisionError:
-    print("Cannot divide by zero.")
+# try:
+#     print("Price of", item, "is Rs.", prices[item])
+# except KeyError:
+#     print(item, "is not available.")
+
+
+
+
+# data = ["10", "25", "abc", "40", "4.5", "7"]
+# numbers = []
+
+# for item in data:
+#     try:
+#         numbers.append(int(item))
+#     except ValueError:
+#         print("Skipping invalid value:", item)
+
+# print("Valid numbers:", numbers)
+# print("Sum:", sum(numbers))
+
+
+
+
+# try:
+#     a = float(input("Enter first number: "))
+#     b = float(input("Enter second number: "))
+#     op = input("Enter operator (+, -, *, /): ")
+
+#     if op == "+":
+#         print("Result =", a + b)
+#     elif op == "-":
+#         print("Result =", a - b)
+#     elif op == "*":
+#         print("Result =", a * b)
+#     elif op == "/":
+#         print("Result =", a / b)
+#     else:
+#         print("Unknown operator")
+
+# except ValueError:
+#     print("Please enter numeric values only.")
+# except ZeroDivisionError:
+#     print("Cannot divide by zero.")
+
+
+
+# Output Questions
+# 1
+# a = 15
+# b = 4
+
+# a += b * 2
+# b **= 2
+
+# print(a)
+# print(b)
+# print(a // b)
+# print(a % b)
+
+
+
+# 2
+# x = 10
+# y = 20
+# z = 5
+
+# print(x < y and y > z)
+# print(x > y or z < x)
+# print(not (x == z))
+# print(x < y and y < z or z == 5)
+
+
+# 3
+# a = [10, 20, 30]
+# b = a
+# c = [10, 20, 30]
+
+# print(20 in a)
+# print(40 not in a)
+# print(a is b)
+# print(a is c)  # it is false, if two variable have same values then it gives True
+# d = 45
+# e = 45
+# print(d is e)
+# print(a == c)
+
+
+
+# 4
+# x = 15
+
+# if x > 20:
+#     print("A")
+# elif x > 10:
+#     print("B")
+
+# if x % 2 == 0:
+#     print("Even")
+# else:
+#     print("Odd")
+
+# print("Done")
+
+
+# 5
+# for i in range(1, 7):
+#     if i == 3:
+#         continue
+
+#     if i == 5:
+#         break
+
+#     print(i, end=" ")
+
+
+
+# 6
+# x = 1
+# total = 0
+
+# while x <= 5:
+#     total += x
+
+#     if total > 6:
+#         break
+
+#     x += 1
+
+# print(x)
+# print(total)
+
+
+
+# 7
+# for i in range(1, 4):
+#     for j in range(1, 4):
+#         if i == j:
+#             continue
+
+#         print(i, j)
+
+
+
+
+# 8
+# names = ["Ali", "Ahmed", "Usman"]
+
+# for index, name in enumerate(names, start=1):
+#     if index == 2:
+#         continue
+
+#     print(index, name)
+
+
+
+# 9
+# a = [1, 2, 3, 4]
+# b = ["A", "B", "C"]
+
+# for x, y in zip(a, b):
+#     print(x, y)
+
+
+
+# 10
+
+
+
+
+
+
+
 
