@@ -457,6 +457,148 @@
 
 
 # 10
+# def calculate(a, b=5):
+#     a = a + b
+#     return a * 2
+
+# x = calculate(3)
+# y = calculate(4, 2)
+
+# print(x)
+# print(y)
+# print(calculate(10, 1))
+
+
+
+# 11
+# numbers = [1, 2, 3, 4, 5]
+# result = list(map(lambda x: x ** 2 if x % 2 == 0 else x * 2, numbers))
+# print(result)
+
+# 12
+# x = 100
+
+# def outer():
+#     x = 50
+
+#     def inner():
+#         global x
+#         x = 200
+#         print(x)
+
+#     inner()
+#     print(x)
+
+# outer()
+# print(x)
+
+# 13
+# numbers = [4, 2, 8, 1]
+
+# print(len(numbers))
+# print(max(numbers))
+# print(sum(numbers))
+
+# max = 100
+
+# print(max)
+
+# What happens here?
+# print(max(numbers))
+# max is a built-in function. When you run max = 100, you overwrite (shadow) that built-in function name 
+# with the integer 100.
+# 1. print(max) simply outputs 100.
+# 2. print(max(numbers)) tries to call 100(numbers) as if the number 100 were a function, causing Python to 
+# crash with a TypeError.
+
+# del max 
+
+
+
+# 14
+# with open("test.txt", "w") as f:
+#     f.write("Python\n")
+#     f.write("Programming")
+
+# with open("test.txt", "a") as f:
+#     f.write("\nExam")
+
+# with open("test.txt", "r") as f:
+#     data = f.read()
+
+# print(data)
+# print(len(data))
+
+
+# 15
+# try:
+#     x = 10
+#     y = 0
+#     print(x / y)
+
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+
+# except Exception:
+#     print("Error occurred")
+
+# else:
+#     print("Success")
+
+# finally:
+#     print("Program ended")
+
+
+
+# def test():
+#     try:
+#         return 10 / 2
+#     except ZeroDivisionError:
+#         return 0
+#     finally:
+#         print("Finally executed")
+
+# result = test()
+# print(result)
+
+
+
+# 16
+# import json
+
+# data = {
+#     "name": "Ali",
+#     "marks": [80, 90, 70],
+#     "passed": True
+# }
+
+# json_data = json.dumps(data)
+
+# loaded = json.loads(json_data)
+
+# print(type(json_data))
+# print(type(loaded))
+# print(loaded["marks"][1])
+# print(loaded["passed"])
+# print(len(loaded["name"]))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
