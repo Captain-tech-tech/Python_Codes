@@ -587,6 +587,40 @@
 
 
 
+# def set_marks(marks):
+#     """Return marks if they are a number from 0 to 100, otherwise raise an exception."""
+#     if type(marks) != int and type(marks) != float:
+#         raise TypeError("marks must be a number")
+#     if marks < 0 or marks > 100:
+#         raise ValueError("marks must be from 0 to 100")
+#     return marks
+
+
+# for m in [85, 120, "ninety"]:
+#     try:
+#         print("Saved:", set_marks(m))
+#     except (TypeError, ValueError) as e:
+#         print("Rejected", m, "->", e)
+
+
+
+# A key that is missing from the dictionary is written as an empty value. A key that is not in fieldnames is an error:
+# writer = csv.writer(f, delimiter=';') # other separators
+
+
+
+
+# # very very important
+# marks = np.array([8, 9, 5, 7, 4])
+# marks[1] = 6.75     # the array holds ints: the decimals are cut off, without any error!
+# marks[2] = "347357"
+# print(marks)
+
+# scores - scores.mean(axis=0)     # (4, 3) - (3,): above average is positive, below is negative
+
+# df['Name', 'Final']     # error: without the inner [], pandas looks for ONE column called ('Name', 'Final')
+
+# students['24P-0101']     # error: there is no column with this name, for row loc is used
 
 
 
@@ -595,13 +629,89 @@
 
 
 
+# df = pd.DataFrame({
+#     'Marks': ['80', '90', 'abc', '70'],
+#     'Age': [20, 21, 19, 22]
+# })
+
+# df['Marks'] = pd.to_numeric(df['Marks'], errors='coerce')
+
+# print(df)
+# print(df.dtypes)
+# print(df['Marks'].isna())
+
+
+
+
+# df1 = pd.DataFrame({
+#     'A': [10, 20],
+#     'B': [30, 40]
+# }, index=['x', 'y'])
+
+# df2 = pd.DataFrame({
+#     'A': [1, 2],
+#     'C': [3, 4]
+# }, index=['y', 'z'])
+
+# print(df1 + df2)
+
+
+
+# df = pd.DataFrame({
+#     'Name': ['Ali', 'Sara', 'Ahmed', 'Usman', 'Hassan'],
+#     'City': ['Lahore', 'Karachi', 'Lahore', 'Karachi', 'Lahore'],
+#     'Marks': [80, 90, 70, 90, 80]
+# })
+
+# print(df.sort_values(['City', 'Marks']))
+
+# print(df.sort_values(
+#     ['City', 'Marks'],
+#     ascending=[True, False]
+# ))
 
 
 
 
 
 
+# df = pd.DataFrame({
+#     'Name': [' ali ', 'SARA', 'Ahmed', ' ali ', 'Usman', 'Sara'],
+#     'City': ['lahore', 'karachi', 'lahore', 'lahore', None, 'karachi'],
+#     'Marks': ['80', '90', 'abc', '80', '45', '70']
+# })
 
+# # Step 1
+# df.columns = df.columns.str.title()
+
+# # Step 2
+# df['Name'] = df['Name'].str.strip().str.title()
+
+# # Step 3
+# df['City'] = df['City'].str.strip().str.title()
+
+# # Step 4
+# df['Marks'] = pd.to_numeric(df['Marks'], errors='coerce')
+
+# # Step 5
+# print(df.isna().sum())
+
+# # Step 6
+# df['City'] = df['City'].fillna('Unknown')
+
+# # Step 7
+# df = df.drop_duplicates()
+
+# # Step 8
+# result = df[df['Marks'] >= 70]
+
+# # Step 9
+# result = result.sort_values('Marks', ascending=False)
+
+# print(result)
+# print(result['City'].unique())
+# print(result['Marks'].mean())
+# print(result.shape)
 
 
 
